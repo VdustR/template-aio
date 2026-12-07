@@ -1,5 +1,11 @@
 # @vdustr/template-aio-ts-lib
 
+## 2.0.4
+
+### Patch Changes
+
+- d95001e: Update cross-spawn to 7.1.2 for Windows development scripts.
+
 ## 2.0.3
 
 ### Patch Changes
