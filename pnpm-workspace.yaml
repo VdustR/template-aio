@@ -61,13 +61,18 @@ onlyBuiltDependencies:
 overrides:
   "@babel/core@7.28.4": 7.29.6
   "@babel/core@7.28.6": 7.29.6
+  "@eslint/config-array@0.23.5>minimatch": 11.0.11
   "@humanfs/node@0.16.7": 0.16.8
+  "@typescript-eslint/typescript-estree@8.59.0>minimatch": 11.0.11
+  "@typescript-eslint/typescript-estree@8.69.0>minimatch": 11.0.11
   ajv@8.17.1: 8.18.0
   brace-expansion@1.1.12: 1.1.21
   brace-expansion@5.0.5: 5.0.12
   browserslist: 4.28.7
+  commitizen@4.3.1>glob: 14.0.6
   defu@6.1.4: 6.1.5
   diff@8.0.2: 8.0.3
+  eslint@10.2.1>minimatch: 11.0.11
   eslint-plugin-vue>postcss-selector-parser: 7.1.6
   fast-uri@3.1.0: 3.1.9
   fast-uri@3.1.8: 3.1.9
@@ -100,6 +105,7 @@ packages:
 
 patchedDependencies:
   braces@3.0.3: patches/braces@3.0.3.patch
+  commitizen@4.3.1: patches/commitizen@4.3.1.patch
 
 publicHoistPattern:
   - "@tsconfig/*"

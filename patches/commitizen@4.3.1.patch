@@ -1,0 +1,24 @@
+diff --git a/dist/configLoader/findup.js b/dist/configLoader/findup.js
+--- a/dist/configLoader/findup.js
++++ b/dist/configLoader/findup.js
+@@ -6,5 +6,5 @@
+ exports.default = void 0;
+ var _path = _interopRequireDefault(require("path"));
+-var _glob = _interopRequireDefault(require("glob"));
++var _glob = require("glob");
+ function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { default: obj }; }
+ function cov_wjwib8bhg() {
+@@ -304,5 +304,5 @@
+   var file;
+   cov_wjwib8bhg().s[0]++;
+-  options = Object.create(options);
++  options = Object.assign({}, options);
+   cov_wjwib8bhg().s[1]++;
+   options.maxDepth = 1;
+@@ -314,5 +314,5 @@
+     file = patterns.filter(function (pattern) {
+       cov_wjwib8bhg().f[1]++;
+-      var configPath = (cov_wjwib8bhg().s[5]++, _glob.default.sync(pattern, options)[0]);
++      var configPath = (cov_wjwib8bhg().s[5]++, _glob.globSync(pattern, options)[0]);
+       cov_wjwib8bhg().s[6]++;
+       if (configPath) {
