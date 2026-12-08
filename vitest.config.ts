@@ -7,7 +7,7 @@ export default defineConfig({
       {
         test: {
           name: "dependency-security",
-          include: ["scripts/dependency-security.test.mjs"],
+          include: ["scripts/dependency-security.test.mjs", "scripts/commitizen-config.test.mjs"],
         },
       },
       {

@@ -18,11 +18,15 @@
     "/pnpm-lock.yaml"
   ],
   "includeRegExpList": ["[ -~]"],
+  "overrides": [
+    { "filename": "patches/commitizen@4.3.1.patch", "ignoreRegExpList": ["cov_[a-z0-9]+"] }
+  ],
   "useGitignore": true,
   "version": "0.2",
   "words": [
     "antfu",
     "commitizen",
+    "czrc",
     "esbuild",
     "humanfs",
     "jiti",
