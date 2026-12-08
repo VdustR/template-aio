@@ -1,5 +1,11 @@
 # @vdustr/template-aio-ts-lib
 
+## 2.0.5
+
+### Patch Changes
+
+- 6f0900f: Update the development tools to use patched glob and minimatch releases while preserving Commitizen configuration discovery.
+
 ## 2.0.4
 
 ### Patch Changes
