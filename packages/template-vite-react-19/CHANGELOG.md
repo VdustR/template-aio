@@ -1,5 +1,11 @@
 # @repo/template-vite-react-19
 
+## 2.0.5
+
+### Patch Changes
+
+- @repo/css-reset@2.0.5
+
 ## 2.0.4
 
 ### Patch Changes
